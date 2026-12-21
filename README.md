@@ -192,6 +192,9 @@ The dashboard provides:
 - Alert percentage.
 - Graphical alert statistics.
 
+<img width="1600" height="770" alt="IMG-20261117-WA0033" src="https://github.com/user-attachments/assets/43d05f4d-6d19-4282-a938-91355b66fbba" />
+<img width="1600" height="842" alt="IMG-20261118-WA0003" src="https://github.com/user-attachments/assets/531ed5dd-8312-4fe9-a323-bf1c583b51da" />
+
 ## 🔮 Future Enhancements
 
 - Integrate GPS-based emergency location tracking.
